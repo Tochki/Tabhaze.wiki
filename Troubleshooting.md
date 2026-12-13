@@ -1,5 +1,29 @@
 # Troubleshooting
 
+## Firefox says the add-on is corrupt
+
+The Tabhaze package is valid — the problem is almost always how it is loaded.
+
+1. Use `about:debugging#/runtime/this-firefox` →
+   **“Load Temporary Add-on…”** → select **`manifest.json`**.
+2. Do not double-click `manifest.json` — that only opens the JSON in a tab.
+3. **Non-ASCII path.** If the folder is inside a path with non-English
+   characters (for example `Документы`), copy it somewhere ASCII-only:
+
+   ```bash
+   cp -r extension ~/tabhaze-extension
+   ```
+
+   Then load `~/tabhaze-extension/manifest.json`.
+4. Make sure Firefox is **142+**: `firefox --version`.
+5. Restart Firefox and try again.
+
+## The add-on disappeared after a restart
+
+That is expected for temporary add-ons: Firefox removes them on shutdown.
+Permanent installation requires a signed AMO build. Until then use
+`about:debugging` or Firefox Developer Edition.
+
 ## “Helper is not installed” / Xray does not start
 
 1. Re-run `python install.py` (Windows) or `python3 install.py`.
