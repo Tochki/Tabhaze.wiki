@@ -39,9 +39,9 @@
 
 ## Firefox не устанавливает расширение
 
-Обычный Firefox принимает только подписанные дополнения. До публикации в AMO
-используйте `about:debugging` → «Load Temporary Add-on» или Firefox Developer
-Edition.
+Поставьте подписанную версию из
+https://addons.mozilla.org/ru/firefox/addon/tabhaze/ — она останется навсегда.
+`about:debugging` и Firefox Developer Edition нужны только для разработки.
 
 ## Высокий пинг
 

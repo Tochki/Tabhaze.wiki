@@ -40,11 +40,11 @@ Tabhaze состоит из двух частей:
 
 ### 3. Расширение
 
-**Вариант А — Firefox Add-ons (AMO).** Когда Tabhaze опубликован, просто
-нажмите «Add to Firefox». При первом запуске расширение само откроет эту
-страницу.
+**Вариант А — Firefox Add-ons (AMO).** Откройте
+https://addons.mozilla.org/ru/firefox/addon/tabhaze/ и нажмите «Add to Firefox».
+При первом запуске расширение само откроет эту страницу.
 
-**Вариант Б — временное дополнение (пока нет AMO):**
+**Вариант Б — временное дополнение (для разработки):**
 
 1. Откройте `about:debugging#/runtime/this-firefox`.
 2. **«Load Temporary Add-on…»**.

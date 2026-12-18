@@ -38,10 +38,11 @@ messaging host and checks that Xray starts. **No administrator rights needed.**
 
 ### 3. Add-on
 
-**A — Firefox Add-ons (AMO).** Once published, press “Add to Firefox”. On first
-install the add-on opens this page automatically.
+**A — Firefox Add-ons (AMO).** Open
+https://addons.mozilla.org/firefox/addon/tabhaze/ and press “Add to Firefox”.
+On first install the add-on opens this page automatically.
 
-**B — Temporary add-on (before AMO):**
+**B — Temporary add-on (for development):**
 
 1. Open `about:debugging#/runtime/this-firefox`.
 2. **“Load Temporary Add-on…”**.

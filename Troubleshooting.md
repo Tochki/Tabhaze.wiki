@@ -38,8 +38,9 @@ Logs: **Console** in settings and
 
 ## Firefox refuses to install the add-on
 
-Release Firefox only accepts signed add-ons. Until Tabhaze is on AMO, use
-`about:debugging` → “Load Temporary Add-on” or Firefox Developer Edition.
+Install the signed version from
+https://addons.mozilla.org/firefox/addon/tabhaze/ — it stays permanently.
+`about:debugging` and Firefox Developer Edition are only for development builds.
 
 ## High latency
 
