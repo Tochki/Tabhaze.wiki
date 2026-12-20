@@ -26,7 +26,7 @@ Permanent installation requires a signed AMO build. Until then use
 
 ## “Helper is not installed” / Xray does not start
 
-1. Re-run `python install.py` (Windows) or `python3 install.py`.
+1. Re-run `install.bat` on Windows, or `python3 install.py` on macOS/Linux.
 2. Check Python: `python --version` (3.10+).
 3. Windows: make sure “Add to PATH” was ticked during Python installation.
 4. Restart Firefox.
@@ -63,8 +63,8 @@ WebRTC: `about:config` → `media.peerconnection.enabled` = `false`.
 ## Uninstall
 
 ```bash
-python3 uninstall.py
+bash host/uninstall.sh
 ```
 
-Then remove the add-on in `about:addons`. Autostart is removed by the checkbox in
+On Windows run `uninstall.bat`. Then remove the add-on in `about:addons`. Autostart is removed by the checkbox in
 Diagnostics.

@@ -21,20 +21,17 @@ and tick **“Add python.exe to PATH”**. Check with `python --version`.
 
 ### 2. Helper
 
-1. Download `tabhaze-1.1.0.zip` from
+1. Download the latest `tabhaze-*.zip` from
    [Releases](https://github.com/Tochki/Tabhaze/releases).
 2. Unpack it (for example to `C:\Users\You\Tabhaze`).
-3. Right-click the folder → **“Open in Terminal”**.
-4. Run:
+3. **Double-click `install.bat`.** It finds Python, downloads Xray, verifies
+   SHA-256, registers the helper for Firefox/Chrome/Edge/Brave and runs a
+   self-test. If SmartScreen appears: **More info → Run anyway**.
+4. Prefer a window? Double-click `install-gui.bat` and press **Install**.
+   Fallback in PowerShell: `python install.py`.
 
-   ```bat
-   python install.py
-   ```
-
-   Or run `install_gui.py` and press **Install** — the same thing in a window.
-
-The installer downloads Xray, verifies its SHA-256, registers the native
-messaging host and checks that Xray starts. **No administrator rights needed.**
+**No administrator rights needed.** The launcher calls the same Python that ran
+the installer, so it works even if Python is not on PATH.
 
 ### 3. Add-on
 
@@ -56,6 +53,18 @@ On first install the add-on opens this page automatically.
 1. Tabhaze icon → **Settings**.
 2. **Subscriptions and keys** → paste a subscription URL → **Save and refresh**.
 3. Open the popup and pick a country or **Fastest (auto)**.
+
+## Chrome / Edge / Brave
+
+The same helper registers native messaging for Chromium browsers. After running
+the installer, load the add-on:
+
+1. `chrome://extensions` (or `edge://extensions`) → Developer mode.
+2. **Load unpacked** → folder `extension-chrome`.
+3. Open the popup → Settings → paste a subscription.
+
+Chrome has no per-tab proxy API, so the country applies to the whole browser.
+The Chrome build lives in `extension-chrome/`; it shares the helper.
 
 ## macOS
 

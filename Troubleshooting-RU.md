@@ -27,7 +27,7 @@
 
 ## «Хелпер не установлен» / Xray не запускается
 
-1. Повторите `python install.py` (Windows) или `python3 install.py`.
+1. Повторите `install.bat` в Windows или `python3 install.py` в macOS/Linux.
 2. Проверьте Python: `python --version` (нужен 3.10+).
 3. Windows: убедитесь, что при установке Python отмечен «Add to PATH».
 4. Перезапустите Firefox.
@@ -65,8 +65,8 @@ Firefox не проксирует WebRTC. Диагностика покажет 
 ## Как удалить
 
 ```bash
-python3 uninstall.py
+bash host/uninstall.sh
 ```
 
-И удалить расширение в `about:addons`. Автозапуск удаляется галочкой в
+В Windows запустите `uninstall.bat`. Затем удалите расширение в `about:addons`. Автозапуск удаляется галочкой в
 Диагностике.
